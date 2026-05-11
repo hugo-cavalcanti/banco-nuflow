@@ -49,7 +49,7 @@ export default function App() {
       { 
         cpf: "111.111.111-11", 
         senhaHash: "sha256_hash_salt_11111111_protected", 
-        nome: "Hugo Cavalcanti", 
+        nome: "Federico Valverde Verde", 
         score: 680, 
         renda: 4500, 
         dadosImportados: [],
@@ -58,7 +58,7 @@ export default function App() {
       { 
         cpf: "222.222.222-22", 
         senhaHash: "sha256_hash_salt_22222222_protected", 
-        nome: "Amanda Silva", 
+        nome: "Maria do Carmo Silva", 
         score: 890, 
         renda: 8500, 
         dadosImportados: ["Inter", "C6 Bank"],
@@ -131,7 +131,7 @@ export default function App() {
           <div>
             <h1 className="text-lg font-bold">{usuarioAtual?.nome}</h1>
             <p className="text-[10px] text-gray-500 font-bold uppercase tracking-widest flex items-center gap-1 text-white">
-              <ShieldCheck size={10} className="text-emerald-500"/> Ambiente Seguro Hash-Table
+              <ShieldCheck size={10} className="text-emerald-500"/> Ambiente Seguro
             </p>
           </div>
         </div>
@@ -175,7 +175,7 @@ export default function App() {
               {isSyncing && <RefreshCw size={12} className="animate-spin text-primary"/>}
             </div>
             <div className="space-y-3">
-              {["Inter", "C6 Bank", "Itaú"].map(bank => (
+              {["PicPay", "Banco do Brasil"].map(bank => (
                 <button key={bank} onClick={() => handleSyncOpenFinance(bank)} disabled={isSyncing}
                   className={`w-full p-4 rounded-2xl text-[10px] font-bold flex justify-between items-center transition-all ${
                     usuarioAtual?.dadosImportados.includes(bank) 
